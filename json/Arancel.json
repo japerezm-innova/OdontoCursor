@@ -1,0 +1,123 @@
+[
+  {
+    "IdPrestacion": 2040,
+    "Prestacion": "tratamiento de conducto premolares",
+    "ValorSinDescuento": 120000,
+    "Boton": 5,
+    "Temporal": "N",
+    "Arcada": "P",
+    "SimCom": "N",
+    "RX": "N",
+    "Texto": null
+  },
+  {
+    "IdPrestacion": 2041,
+    "Prestacion": "tratamiento de conducto molares",
+    "ValorSinDescuento": 150000,
+    "Boton": 5,
+    "Temporal": "N",
+    "Arcada": "P",
+    "SimCom": "N",
+    "RX": "N",
+    "Texto": null
+  },
+  {
+    "IdPrestacion": 5030,
+    "Prestacion": "Corona periferica completa",
+    "ValorSinDescuento": 300000,
+    "Boton": 7,
+    "Temporal": "N",
+    "Arcada": "P",
+    "SimCom": "N",
+    "RX": "N",
+    "Texto": null
+  },
+  {
+    "IdPrestacion": 5031,
+    "Prestacion": "Corona metal porcelana",
+    "ValorSinDescuento": 350000,
+    "Boton": 7,
+    "Temporal": "N",
+    "Arcada": "P",
+    "SimCom": "N",
+    "RX": "N",
+    "Texto": null
+  },
+  {
+    "IdPrestacion": 5032,
+    "Prestacion": "Inlay",
+    "ValorSinDescuento": 200000,
+    "Boton": 2,
+    "Temporal": "N",
+    "Arcada": "P",
+    "SimCom": "N",
+    "RX": "N",
+    "Texto": null
+  },
+  {
+    "IdPrestacion": 4410,
+    "Prestacion": "Extracción simple",
+    "ValorSinDescuento": 180500,
+    "Boton": 6,
+    "Temporal": "N",
+    "Arcada": "P",
+    "SimCom": "N",
+    "RX": "N",
+    "Texto": null
+  },
+  {
+    "IdPrestacion": 5000,
+    "Prestacion": "Raíz",
+    "ValorSinDescuento": 100000,
+    "Boton": 13,
+    "Temporal": "N",
+    "Arcada": "P",
+    "SimCom": "N",
+    "RX": "N",
+    "Texto": null
+  },
+  {
+    "IdPrestacion": 4030,
+    "Prestacion": "Obturación de cemento vidrio ionómero ",
+    "ValorSinDescuento": 30375,
+    "Boton": 3,
+    "Temporal": "S",
+    "Arcada": "P",
+    "SimCom": "N",
+    "RX": "N",
+    "Texto": null
+  },
+  {
+    "IdPrestacion": 8457,
+    "Prestacion": "Destartraje supragigival y limpieza",
+    "ValorSinDescuento": 19575,
+    "Boton": 13,
+    "Temporal": null,
+    "Arcada": "G",
+    "SimCom": "N",
+    "RX": "N",
+    "Texto": null
+  },
+  {
+    "IdPrestacion": 6453,
+    "Prestacion": "Restauración Fotocurado Complejo",
+    "ValorSinDescuento": 54675,
+    "Boton": 4,
+    "Temporal": "N",
+    "Arcada": "P",
+    "SimCom": "C",
+    "RX": "N",
+    "Texto": null
+  },
+  {
+    "IdPrestacion": 3549,
+    "Prestacion": "Vidrio ionómero Simple",
+    "ValorSinDescuento": 30375,
+    "Boton": 15,
+    "Temporal": "N",
+    "Arcada": "P",
+    "SimCom": "N",
+    "RX": "N",
+    "Texto": "VID"
+  }
+]

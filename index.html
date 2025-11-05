@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Odontodiagrama - Sistema Completo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Panel de Botones -->
+        <div class="buttons-panel">
+            <h2>Prestaciones</h2>
+            <div class="buttons-group prestaciones-buttons" id="prestacionesButtons">
+                <!-- Botones 1-11 se cargarán dinámicamente -->
+            </div>
+            <h2>Operaciones</h2>
+            <div class="buttons-group operaciones-buttons" id="operacionesButtons">
+                <!-- Botones 12-15 se cargarán dinámicamente -->
+            </div>
+        </div>
+
+        <!-- Odontodiagrama -->
+        <div class="diagram-panel">
+            <div class="diagram-container">
+                <img id="odontodiagramImage" src="Images/ODONTO2.bmp" alt="Odontodiagrama" />
+                <canvas id="shapesCanvas"></canvas>
+                <svg id="shapesSVG" class="shapes-overlay"></svg>
+                <!-- Áreas sensibles para las 32 piezas se crearán dinámicamente -->
+                <div class="sensitive-areas" id="sensitiveAreas"></div>
+            </div>
+        </div>
+
+        <!-- Lista de Prestaciones -->
+        <div class="prestaciones-panel">
+            <h2>Prestaciones Valoradas</h2>
+            <div class="prestaciones-table-container">
+                <table class="prestaciones-table" id="prestacionesTable">
+                    <thead>
+                        <tr>
+                            <th></th>
+                            <th>Prestaciones</th>
+                            <th>Pieza</th>
+                            <th>Valor Sin/Descto</th>
+                            <th>Valor Con/Descto</th>
+                        </tr>
+                    </thead>
+                    <tbody id="prestacionesTableBody">
+                        <!-- Filas se agregarán dinámicamente -->
+                    </tbody>
+                    <tfoot>
+                        <tr class="total-row">
+                            <td colspan="3"><strong>Total</strong></td>
+                            <td id="totalSinDescuento">0</td>
+                            <td id="totalConDescuento">0</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal para Selección de Prestaciones -->
+    <div id="prestacionModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h3>Seleccionar Prestación</h3>
+            <div id="prestacionesList" class="prestaciones-list">
+                <!-- Lista de prestaciones se cargará dinámicamente -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal para Selección de Caras -->
+    <div id="carasModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h3>Seleccionar Caras</h3>
+            <div id="carasList" class="caras-list">
+                <!-- Lista de caras se cargará dinámicamente -->
+            </div>
+            <button id="confirmCarasBtn" class="confirm-btn">Confirmar</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
